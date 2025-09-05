@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: white;
+  min-height: 100vh;
+  color: black;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.cabecalho {
+  text-align: center;
+  color: black;
+  margin-bottom: 30px;
+}
+
+.cabecalho h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: none;
+}
+
+.cabecalho p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.navegacao {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.botao-atividade {
+  background: #f0f0f0;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  color: black;
+}
+
+.botao-atividade:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.botao-atividade.ativo {
+  background: #333;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.conteudo-principal {
+  display: flex;
+  justify-content: center;
+}
+
+.card-atividade {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border: 1px solid #ddd;
+  max-width: 600px;
+  width: 100%;
+}
+
+.card-atividade h2 {
+  color: black;
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* Estilos para os componentes */
+.atividade-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.contador-section, .input-section, .votacao-section, .carrinho-section, 
+.conversor-section, .progresso-section {
+  width: 100%;
+  text-align: center;
+}
+
+.botao-primario {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 5px;
+  transition: background 0.3s ease;
+}
+
+.botao-primario:hover {
+  background: #555;
+}
+
+.botao-secundario {
+  background: #666;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 5px;
+  transition: background 0.3s ease;
+}
+
+.botao-secundario:hover {
+  background: #888;
+}
+
+.input-campo {
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  margin: 5px;
+  width: 200px;
+}
+
+.input-campo:focus {
+  outline: none;
+  border-color: #333;
+}
+
+.resultado {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.aprovado {
+  color: #2e7d32;
+  background: #f1f8e9;
+}
+
+.reprovado {
+  color: #c62828;
+  background: #ffebee;
+}
+
+.barra-progresso {
+  width: 100%;
+  height: 30px;
+  background: #f0f0f0;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.barra-progresso-preenchida {
+  height: 100%;
+  background: #333;
+  transition: width 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .navegacao {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .botao-atividade {
+    width: 250px;
+  }
+  
+  .card-atividade {
+    margin: 0 10px;
+    padding: 20px;
+  }
+}
